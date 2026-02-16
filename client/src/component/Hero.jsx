@@ -36,18 +36,25 @@ export default function Hero() {
                         </p>
 
                         <div className={`mt-10 transition-all duration-1000 delay-400 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
-                            <button className="relative group px-8 py-3 text-lg font-semibold overflow-hidden rounded-lg bg-linear-to-r from-green-500 to-cyan-500 text-black shadow-lg shadow-green-500/50 hover:shadow-xl hover:shadow-green-400/70 transition-all duration-300 transform hover:scale-105 active:scale-95">
-                                <span className="absolute inset-0 bg-linear-to-r from-transparent via-white to-transparent opacity-0 group-hover:opacity-30 -translate-x-full group-hover:translate-x-full transition-all duration-500"></span>
-                                <span className="relative flex items-center gap-2">
-                                    Let's Chat!
-                                    <span className="inline-block animate-bounce">💬</span>
-                                </span>
-                            </button>
 
-                            <button className="ml-4 px-8 py-3 text-lg font-semibold border-2 border-cyan-400 text-cyan-400 rounded-lg hover:bg-cyan-400 hover:text-black transition-all duration-300 transform hover:scale-105 active:scale-95 hover:shadow-lg hover:shadow-cyan-400/50">
-                                View My Work
-                            </button>
+                            <a href="#contact">
+                                <button className="relative group px-8 py-3 text-lg font-semibold overflow-hidden rounded-lg bg-linear-to-r from-green-500 to-cyan-500 text-black shadow-lg shadow-green-500/50 hover:shadow-xl hover:shadow-green-400/70 transition-all duration-300 transform hover:scale-105 active:scale-95">
+                                    <span className="absolute inset-0 bg-linear-to-r from-transparent via-white to-transparent opacity-0 group-hover:opacity-30 -translate-x-full group-hover:translate-x-full transition-all duration-500"></span>
+                                    <span className="relative flex items-center gap-2">
+                                        Let's Chat!
+                                        <span className="inline-block animate-bounce">💬</span>
+                                    </span>
+                                </button>
+                            </a>
+
+                            <a href="#projects">
+                                <button className="ml-4 px-8 py-3 text-lg font-semibold border-2 border-cyan-400 text-cyan-400 rounded-lg hover:bg-cyan-400 hover:text-black transition-all duration-300 transform hover:scale-105 active:scale-95 hover:shadow-lg hover:shadow-cyan-400/50">
+                                    View My Work
+                                </button>
+                            </a>
+
                         </div>
+
 
                         <div className={`flex flex-col sm:flex-row justify-center md:justify-start gap-8 sm:gap-12 mt-16 transition-all duration-1000 delay-500 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
                             <div className="group cursor-pointer">

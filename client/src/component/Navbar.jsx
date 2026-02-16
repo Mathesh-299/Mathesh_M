@@ -20,8 +20,8 @@ export default function Navbar() {
 
     const navItems = [
         { name: "< Services >", id: "services" },
-        { name: "Works", id: "portfolio" },
-        { name: "Notes", id: "about" },
+        { name: "Works", id: "projects" },
+        { name: "Tech Skills", id: "techstack" },
         { name: "Contacts", id: "contact" },
     ];
 
