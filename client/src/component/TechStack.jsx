@@ -53,7 +53,7 @@ const Techstack = () => {
 
     const newLocal = "h-1 w-32 bg-gradient-to-r from-cyan-400 to-purple-600 mx-auto mt-6 rounded-full";
     return (
-        <div className="min-h-screen bg-linear-to-br from-slate-900 via-slate-800 to-slate-900 py-20 px-4">
+        <div className="min-h-screen bg-linear-to-br from-slate-900 via-slate-800 to-slate-900 pt-40 pb-20 px-4">
             <div className="text-center mb-16">
                 <h2 className="text-5xl md:text-6xl font-bold text-transparent bg-clip-text bg-linear-to-r from-cyan-400 via-blue-500 to-purple-600 mb-4 animate-pulse">
                     Tech Stack & Tools
