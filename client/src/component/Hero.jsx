@@ -77,7 +77,7 @@ export default function Hero() {
                                     <div className="absolute inset-0 bg-linear-to-r from-cyan-400/0 to-blue-500/0 group-hover:from-cyan-400/10 group-hover:to-blue-500/10 blur-lg rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                                 </div>
                                 <p className="text-xs text-gray-400 tracking-widest font-semibold group-hover:text-cyan-400 transition-colors">
-                                    🚀 PROJECTS DELIVERED
+                                    🚀 PROJECTS WORKED
                                 </p>
                             </div>
 
