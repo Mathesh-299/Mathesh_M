@@ -48,7 +48,7 @@ export default function Services() {
 
     return (
         <section id="services" className="relative min-h-screen bg-linear-to-br from-[#0f1216] via-[#1a1f26] to-[#0f1216] text-white pt-20 pb-20 px-4 overflow-hidden">
-            
+
             <div className="absolute top-20 left-10 w-72 h-72 bg-linear-to-br from-cyan-500/10 to-transparent rounded-full blur-3xl animate-pulse"></div>
             <div className="absolute bottom-20 right-10 w-72 h-72 bg-linear-to-bl from-purple-500/10 to-transparent rounded-full blur-3xl animate-pulse" style={{ animationDelay: "2s" }}></div>
 
@@ -69,7 +69,7 @@ export default function Services() {
                     </h2>
 
                     <p className="text-gray-300 mt-16 max-w-2xl mx-auto text-lg leading-relaxed">
-                        As a passionate full-stack developer, I build modern, responsive, and scalable web applications 
+                        As a passionate full-stack developer, I build modern, responsive, and scalable web applications
                         <span className="text-green-400 font-semibold"> using the latest technologies</span> and best practices.
                     </p>
                 </div>
@@ -88,7 +88,7 @@ export default function Services() {
                             <div className={`absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-0.5 bg-linear-to-r ${service.gradient} blur`}></div>
 
                             <div className="relative bg-linear-to-br from-[#1a1f26] to-[#0f1216] rounded-2xl p-8 border border-[#242a31] group-hover:border-transparent transition-all duration-300 h-full">
-                                
+
                                 <div className="relative mb-6">
                                     <div className={`absolute inset-0 bg-linear-to-r ${service.gradient} rounded-lg opacity-0 group-hover:opacity-30 transition-opacity duration-300 blur-lg`}></div>
                                     <div className="relative text-5xl p-4 rounded-lg bg-linear-to-br from-gray-800 to-gray-900 group-hover:scale-110 transition-transform duration-300 inline-block">
@@ -129,7 +129,7 @@ export default function Services() {
                     <p className="text-gray-300 mb-6 max-w-xl mx-auto">
                         Let's collaborate and build something amazing together. I'm excited to bring your ideas to life!
                     </p>
-                    <button className="relative group px-8 py-3 text-lg font-semibold overflow-hidden rounded-lg bg-linear-to-r from-green-500 to-cyan-500 text-black shadow-lg shadow-green-500/50 hover:shadow-xl hover:shadow-green-400/70 transition-all duration-300 transform hover:scale-105 active:scale-95">
+                    <button onClick={() => document.getElementById("contact").scrollIntoView({ behavior: "smooth" })} className="relative group px-8 py-3 text-lg font-semibold overflow-hidden rounded-lg bg-linear-to-r from-green-500 to-cyan-500 text-black shadow-lg shadow-green-500/50 hover:shadow-xl hover:shadow-green-400/70 transition-all duration-300 transform hover:scale-105 active:scale-95">
                         <span className="absolute inset-0 bg-linear-to-r from-transparent via-white to-transparent opacity-0 group-hover:opacity-30 -translate-x-full group-hover:translate-x-full transition-all duration-500"></span>
                         <span className="relative">Get In Touch</span>
                     </button>
