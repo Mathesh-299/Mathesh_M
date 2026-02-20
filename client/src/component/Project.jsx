@@ -8,75 +8,90 @@ export default function Project() {
     const projects = [
         {
             id: 1,
-            title: "E-Commerce Platform",
-            description: "Full-stack e-commerce application with payment integration, product management, and user authentication.",
-            image: "🛒",
-            technologies: ["React", "Node.js", "MongoDB", "Stripe"],
+            title: "Smart Contact Book",
+            description: "A full-stack MERN application that allows users to securely store, manage, search, and organize contacts with authentication and responsive UI. Built with modern UI animations and optimized performance.",
+            image: "📒",
+            technologies: ["React", "Node.js", "Express.js", "MongoDB", "JWT", "Tailwind CSS"],
             category: "fullstack",
-            github: "#",
-            live: "#",
+            github: "https://github.com/Mathesh-299/Smart_Contact_Book",
+            live: "https://smart-contact-book-vcci.vercel.app/",
             gradient: "from-cyan-500 to-blue-500",
-            highlights: ["Real-time inventory", "Secure payments", "Admin dashboard"]
+            highlights: [
+                "JWT-based authentication",
+                "Add, edit & delete contacts",
+                "Search & filter functionality",
+                "Protected routes",
+                "Responsive modern UI"
+            ]
         },
         {
             id: 2,
-            title: "Task Management App",
-            description: "Collaborative task management tool with real-time updates, team collaboration features, and analytics.",
-            image: "✓",
-            technologies: ["React", "Firebase", "Tailwind", "Redux"],
-            category: "frontend",
-            github: "#",
-            live: "#",
+            title: "Turf Hub",
+            description: "An online turf booking system that allows users to view available turfs, check time slots, and book grounds in real-time. Includes admin panel for turf management and secure JWT authentication.",
+            image: "⚽",
+            technologies: ["React", "Node.js", "Express.js", "MongoDB", "JWT", "Tailwind CSS"],
+            category: "fullstack",
+            github: "https://github.com/Mathesh-299/Turf_Hub",
+            live: "https://turf-hub-orcin.vercel.app/",
             gradient: "from-green-500 to-emerald-500",
-            highlights: ["Real-time sync", "Team collab", "Analytics dashboard"]
+            highlights: [
+                "Real-time slot booking",
+                "Admin turf management",
+                "JWT authentication",
+                "Image upload with Multer",
+                "Responsive dashboard"
+            ]
         },
         {
             id: 3,
-            title: "Weather Dashboard",
-            description: "Real-time weather application with location-based forecasts, interactive maps, and weather alerts.",
-            image: "🌤️",
-            technologies: ["React", "OpenWeather API", "Chart.js", "Axios"],
+            title: "NPO Website",
+            description: "A responsive website developed for a Non-Profit Organization with dynamic sections, donation awareness content, and modern UI design.",
+            image: "🌍",
+            technologies: ["React", "Tailwind CSS", "Framer Motion", "Vite"],
             category: "frontend",
             github: "#",
-            live: "#",
+            live: "https://npo-website.vercel.app/",
             gradient: "from-purple-500 to-pink-500",
-            highlights: ["Live weather data", "7-day forecast", "Weather alerts"]
+            highlights: [
+                "Modern responsive design",
+                "Smooth animations",
+                "SEO-friendly structure",
+                "Optimized performance"
+            ]
         },
         {
             id: 4,
-            title: "Chat Application",
-            description: "Real-time messaging platform with user authentication, message encryption, and file sharing capabilities.",
-            image: "💬",
-            technologies: ["React", "Socket.io", "Express.js", "MongoDB"],
-            category: "fullstack",
-            github: "#",
-            live: "#",
+            title: "Authentication API",
+            description: "A secure backend authentication system built with Node.js and Express.js featuring JWT authentication, password hashing, and protected API routes.",
+            image: "🔐",
+            technologies: ["Node.js", "Express.js", "MongoDB", "JWT", "bcrypt"],
+            category: "backend",
+            github: "https://github.com/Mathesh-299/Authentication",
+            live: "https://authentication-tlb9.onrender.com/api/",
             gradient: "from-orange-500 to-red-500",
-            highlights: ["Real-time chat", "Encrypted msgs", "File sharing"]
+            highlights: [
+                "JWT token generation",
+                "Password hashing with bcrypt",
+                "Protected routes middleware",
+                "RESTful API structure"
+            ]
         },
         {
             id: 5,
             title: "Portfolio Website",
-            description: "Modern portfolio website with smooth animations, responsive design, and interactive components.",
-            image: "🎨",
+            description: "A modern developer portfolio showcasing projects, skills, and experience with smooth animations and responsive design.",
+            image: "💼",
             technologies: ["React", "Tailwind CSS", "Framer Motion", "Vite"],
             category: "frontend",
-            github: "#",
+            github: "https://github.com/Mathesh-299/Mathesh_M",
             live: "#",
             gradient: "from-indigo-500 to-purple-500",
-            highlights: ["Smooth animations", "Mobile responsive", "SEO optimized"]
-        },
-        {
-            id: 6,
-            title: "API Management System",
-            description: "Comprehensive REST API with documentation, rate limiting, and monitoring capabilities.",
-            image: "⚙️",
-            technologies: ["Express.js", "MongoDB", "JWT", "Docker"],
-            category: "backend",
-            github: "#",
-            live: "#",
-            gradient: "from-teal-500 to-cyan-500",
-            highlights: ["Rate limiting", "JWT auth", "API docs"]
+            highlights: [
+                "Animated UI components",
+                "Fully responsive layout",
+                "Project showcase section",
+                "Optimized performance"
+            ]
         }
     ];
 
@@ -87,8 +102,8 @@ export default function Project() {
         { id: "fullstack", label: "Full Stack", count: projects.filter(p => p.category === "fullstack").length }
     ];
 
-    const filteredProjects = activeFilter === "all" 
-        ? projects 
+    const filteredProjects = activeFilter === "all"
+        ? projects
         : projects.filter(p => p.category === activeFilter);
 
     return (
@@ -128,16 +143,14 @@ export default function Project() {
                             key={cat.id}
                             onClick={() => setActiveFilter(cat.id)}
                             style={{ animation: `slideIn 0.6s ease-out ${0.15 + idx * 0.05}s both` }}
-                            className={`px-6 py-2.5 rounded-lg font-semibold transition-all duration-300 border ${
-                                activeFilter === cat.id
+                            className={`px-6 py-2.5 rounded-lg font-semibold transition-all duration-300 border ${activeFilter === cat.id
                                     ? "bg-linear-to-r from-purple-500 to-pink-500 text-white border-purple-400 shadow-lg shadow-purple-500/50"
                                     : "bg-gray-900/50 border-gray-700 text-gray-300 hover:border-gray-600 hover:bg-gray-900/80"
-                            }`}
+                                }`}
                         >
                             {cat.label}
-                            <span className={`ml-2 text-xs font-bold px-2 py-0.5 rounded-full ${
-                                activeFilter === cat.id ? "bg-white/20" : "bg-gray-800"
-                            }`}>
+                            <span className={`ml-2 text-xs font-bold px-2 py-0.5 rounded-full ${activeFilter === cat.id ? "bg-white/20" : "bg-gray-800"
+                                }`}>
                                 {cat.count}
                             </span>
                         </button>
