@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1320" />
+      <stop offset="100%" stop-color="#152238" />
+    </linearGradient>
+    <linearGradient id="acc1" x1="0" y1="0" x2="800" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5B869" />
+      <stop offset="100%" stop-color="#F2D29B" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg1)" />
+  <circle cx="660" cy="110" r="180" fill="#E5B869" fill-opacity="0.08" />
+  <rect x="64" y="64" width="672" height="352" rx="20" fill="#101B2D" stroke="#243550" stroke-width="2" />
+  <rect x="96" y="98" width="210" height="24" rx="12" fill="#1C2C47" stroke="#243550" />
+  <text x="114" y="115" fill="#F2D29B" font-family="monospace" font-size="12" font-weight="600">MERN • JWT • RBAC</text>
+  <text x="96" y="182" fill="#F4F6F9" font-family="Georgia, serif" font-size="40">Turf Hub</text>
+  <text x="96" y="218" fill="#A8B5C8" font-family="sans-serif" font-size="17">Online Turf Booking System · 15+ REST APIs</text>
+  <rect x="96" y="260" width="188" height="110" rx="14" fill="#152238" stroke="#243550" />
+  <text x="116" y="302" fill="#E5B869" font-family="Georgia, serif" font-size="22">Slot Engine</text>
+  <text x="116" y="330" fill="#7B8BA3" font-family="monospace" font-size="12">MongoDB Indexing</text>
+  <rect x="306" y="260" width="188" height="110" rx="14" fill="#152238" stroke="#243550" />
+  <text x="326" y="302" fill="#F2D29B" font-family="Georgia, serif" font-size="22">JWT + RBAC</text>
+  <text x="326" y="330" fill="#7B8BA3" font-family="monospace" font-size="12">Role Middleware</text>
+  <rect x="516" y="260" width="188" height="110" rx="14" fill="#152238" stroke="#243550" />
+  <text x="536" y="302" fill="#E5B869" font-family="Georgia, serif" font-size="22">15+ APIs</text>
+  <text x="536" y="330" fill="#7B8BA3" font-family="monospace" font-size="12">Modular Express</text>
+</svg>

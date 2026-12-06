@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0b1320;
+  --bg-secondary: #101b2d;
+  --bg-card: #152238;
+  --bg-elevated: #1c2c47;
+  --accent-primary: #e5b869;
+  --accent-secondary: #f2d29b;
+  --accent-hover: #9f6b1e;
+  --text-primary: #f4f6f9;
+  --text-secondary: #a8b5c8;
+  --text-muted: #7b8ba3;
+  --border-subtle: #243550;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  overflow-x: hidden;
+}
+
+@layer components {
+  .editorial-card {
+    @apply rounded-2xl border transition-all duration-300;
+    @apply border-stone-200 bg-white shadow-editorial-light;
+    @apply dark:border-[#243550] dark:bg-[#152238] dark:shadow-editorial-sm;
+  }
+
+  .editorial-card-elevated {
+    @apply rounded-2xl border transition-all duration-300;
+    @apply border-stone-200 bg-white shadow-editorial-light;
+    @apply dark:border-[#243550] dark:bg-[#1C2C47] dark:shadow-editorial-md;
+  }
+
+  .editorial-pill {
+    @apply rounded-full border transition-colors duration-200;
+    @apply border-stone-200 bg-white/90 text-[#0B1320];
+    @apply dark:border-[#243550] dark:bg-[#101B2D] dark:text-[#A8B5C8];
+  }
+
+  .editorial-divider {
+    @apply h-px w-full bg-stone-200 dark:bg-[#243550];
+  }
+
+  .text-mint-gradient {
+    @apply bg-accent-gradient bg-clip-text text-transparent;
+  }
+
+  .focus-ring {
+    @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E5B869] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F6F7F9] dark:focus-visible:ring-offset-[#0B1320];
+  }
+}
+
+/* Refined Midnight Navy & Warm Amber scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(229, 184, 105, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(229, 184, 105, 0.5);
+}
